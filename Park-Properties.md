@@ -1,6 +1,6 @@
 # Open Data Portal
 
-https://data.cityofnewyork.us/City-Government/Parks-Properties/rjaj-zgq7
+(New link, June 2018) https://data.cityofnewyork.us/City-Government/Parks-Properties/k2ya-ucmv
 
 As of summer 2018 The Department of Parks and Recreation releases this dataset monthly.  The Department of Information Technology and Telecommunications refreshes the Open Data Portal with the monthly release provided by the Department of Parks and Recreation.
 
