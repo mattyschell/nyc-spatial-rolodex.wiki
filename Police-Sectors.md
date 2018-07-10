@@ -6,6 +6,8 @@ https://data.cityofnewyork.us/Public-Safety/NYPD-Sectors/eizi-ujye
 
 Maintained by the New York Police Department.  Clipped to shoreline.
 
+Historically this dataset has included sliver artifacts that are the result of clipping the sectors to a shoreline that does not align perfectly with sector boundaries that are defined at the water's edge.  For example, the southern tip of Roosevelt Island appeared to be shared by three sectors.  Recent releases of this dataset have been better aligned with the shoreline used in clipping.  But use caution.
+
 # City Databases
 
 The Department of Information Technology and Telecommunications receives from the New York Police Department un-clipped to shoreline police sectors that are stored in the Citywide Street Centerline database.  These police sectors are not currently published.
