@@ -9,6 +9,8 @@ The Department of Information Technology and Telecommunications also maintains a
 
 https://data.cityofnewyork.us/Housing-Development/Building-Footprints/nqwf-w8eh
 
+The GIS group in the Department of Information Technology and Telecommunications publishes a slightly processed version of their internal buildings data to the Open Data Portal monthly.
+
 This dataset includes small placeholder triangular building footprints that are "marked for construction" where editors do not have available imagery or other city records indicating the building footprint.  Many users will want to filter these triangles out of the building footprints before use.   To identify most of these triangles:
 
 * Number of vertices is 4
