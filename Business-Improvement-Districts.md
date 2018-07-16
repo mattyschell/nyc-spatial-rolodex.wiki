@@ -2,6 +2,8 @@ The Department of Information Technology and Telecommunications maintains Busine
 
 Editors create a single Business Improvement District by snapping polygons to street centerlines and shore lines. Some Business Improvement Districts are multi-part polygons. The standalone Citywide Street Centerline feature class is called businessimprovementdistrict. 
 
+See also the metadata here: https://github.com/CityOfNewYork/nyc-geo-metadata/blob/master/Metadata/Metadata_BIDs.md
+
 ### Open Data Portal
 
 https://data.cityofnewyork.us/Business/Business-Improvement-Districts/ejxk-d93y
