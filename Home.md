@@ -60,6 +60,8 @@
 
 ## W
 
+[[Wifi-Hotspots]]
+
 ## X
 
 ## Y
