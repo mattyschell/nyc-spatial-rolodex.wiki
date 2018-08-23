@@ -22,7 +22,14 @@
 
 ## H
 
+[[Historic-Districts]]
+
+
 ## I
+
+[[Individual-Landmarks]]
+
+[[Interior-Landmarks]]
 
 ## J
 
@@ -55,6 +62,8 @@
 ## R
 
 ## S
+
+[[Scenic-Landmarks]]
 
 [[Subway-Entrances]]
 
