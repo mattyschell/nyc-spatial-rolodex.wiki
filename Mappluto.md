@@ -12,4 +12,10 @@ The open data portal is a "link dataset" pointing to the real data on Bytes of t
 
 https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-Map-MapPLUTO-/f888-ni5f
 
+# PLUTO Data Downloader
+
+Verify that the version of the data currently being returned.
+
+https://github.com/chriswhong/plutoplus
+
 
