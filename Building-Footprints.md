@@ -19,6 +19,16 @@ This dataset includes small placeholder triangular building footprints that are 
 
 This will get most, but not all triangles.  Good luck.
 
+### Microsoft's Robot-Generated Building Footprints
+
+Microsoft released an ODBL-licensed nationwide building footprint dataset.  
+
+https://github.com/Microsoft/USBuildingFootprints/
+
+The format is GeoJSON and downloads are chunked by state.  To clip New York City and output a shapefile, ogr2ogr is always a solid option.
+
+   `ogr2ogr -f "ESRI Shapefile" nyc.shp NewYork.json -clipsrc -74.3027914 40.4681991 -73.61703247 40.97574288`
+
 
 
 
