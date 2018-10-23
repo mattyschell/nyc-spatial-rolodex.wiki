@@ -17,7 +17,11 @@ The streets dataset includes linear collection features where a single record ma
 
 http://www.nyc.gov/html/dot/html/infrastructure/capital-projects.shtml
 
-The Department of Transportation provides detailed info on selected projects, including some web mapping viewers.  There may also be downloadable datasets. 
+or 
+
+http://www.nyc.gov/html/dot/html/about/datafeeds.shtml
+
+The Department of Transportation provides detailed info on selected projects, including some web mapping viewers.  There may also be downloadable datasets under the second link (see "NYC DOT 10 Year Street Reconstruction Capital Plan").  Though as of writing this page (Fall 2018) the download on DOT's site yields a 2015 dataset.
 
 
 
