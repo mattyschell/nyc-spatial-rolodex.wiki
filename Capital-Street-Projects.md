@@ -10,7 +10,7 @@ https://data.cityofnewyork.us/Transportation/New-York-City-Street-Reconstruction
 
 This dataset is rarely updated to match the current projects at the Department of Transportation.  As of 2015 the zip file yields a strange hierarchy of directories containing what appear to be identical shapefiles under different directory trees.
 
-The streets dataset includes linear collection features where a single record maps to multiple disconnected street segments.
+The streets dataset may include some linear collection features where a single record maps to multiple disconnected street segments.  Similarly the points layer may include some (or all) records that are point collections. Most users will want to explode these collections into individual records unless they are in to that type of anarchy.
 
 
 ### New York City Department of Transportation 
