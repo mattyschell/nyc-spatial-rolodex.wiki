@@ -1,5 +1,6 @@
-The Department of City Planning maintains Election Districts in the New York City Street Centerline Database.  
+The Department of City Planning and the Board of Elections in the City of new York maintain Election Districts in the New York City Street Centerline Database.  
 
+Due to state law no reapportionment can be done within two years of the decennial census.  The next update to election district lines will likely not be until the end of 2020.  However boundaries occasionally realign to match edits in the underlying geography.
 
 ### Open Data Portal
 
