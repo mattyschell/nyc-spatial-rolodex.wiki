@@ -6,7 +6,7 @@ The USPS site for pricing direct mailers may be useful for visualizing mail carr
 
 https://eddm.usps.com/eddm/customer/routeSearch.action
 
-### Open Data Portal
+### NYC Open Data
 
 https://data.cityofnewyork.us/Business/Zip-Code-Boundaries/i8iw-xf4u
 
@@ -16,8 +16,11 @@ There's no clear metadata on the source of this Open Data Portal file other than
 
 The data is different enough from Census Zip Code Tabulation Areas that it may have been purchased from a vendor (this is common for zip code data) and has been kicking around city agencies as the official zip codes for years.
 
-As of Summer 2018 the dataset contains 263 "zip codes," which matches the 263 zip codes in the Department of Information Technology and Telecommunications' zip code layer in the internal Citywide Street Centerline database.  So this dataset may be actively updated and pushed to the open data portal, or it may be that the same 4 year old dataset is just hanging around, becoming finely aged.  
+### NYC Street Centerline Database
 
+The Department of Information Technology and Telecommunications, in partnership with the Department of City Planning, maintains a zip code feature class in the Street Centerline (CSCL) database.  The data is not published.  It likely feeds into New York City's geocoders of record (see below, "Geocoding and Addresses").
+
+Should you find yourself with a copy of this unpublished zip code layer, be aware that it may look different than the Open Data zip codes, but that's likely due to a repeat of the issue described above, where overlapping shapes obscure each other depending on the drawing order of your visualization software.  
 
 ### Other Sources
 
@@ -28,6 +31,22 @@ https://www.census.gov/cgi-bin/geo/shapefiles/index.php
 US Census Bureau ZCTA Cartographic Boundary Files (generalized).  
 
 https://www.census.gov/geo/maps-data/data/cbf/cbf_zcta.html
+
+### Geocoding and Addresses
+
+Given an address we can also derive Zip Codes from New York City's geocoders.  See for example:
+
+* GOAT (http://a030-goat.nyc.gov/goat/Default.aspx)
+* Geosupport (https://www1.nyc.gov/site/planning/data-maps/open-data/dwn-gde-home.page)
+* Geoclient (https://api.cityofnewyork.us/geoclient/v1/doc)
+
+Zip codes are also baked into [[Address-Points]]
+
+All three of the links above should return the same zip code for an address.  Given the buffet of zip code boundaries available however, the zip code returned may or may not correspond to any of the other known zip code boundaries.
+
+
+
+
 
 
 
