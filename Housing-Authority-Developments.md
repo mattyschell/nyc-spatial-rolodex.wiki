@@ -1,0 +1,6 @@
+# Open Data Portal
+
+https://data.cityofnewyork.us/Housing-Development/Map-of-NYCHA-Developments/i9rv-hdr5
+
+The boundaries appear to be digitized by hand around Housing Authority developments, using tax lots as a base layer.  The New York City Housing authority has also begun a plan called "Next Generation NYCHA" in which portions of land within these shapes are leased to private developers meaning that, counter-intuitively, new privately owned properties may exist on Housing Authority land.
+
