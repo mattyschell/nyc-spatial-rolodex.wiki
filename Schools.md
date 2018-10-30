@@ -15,4 +15,4 @@ http://docs.capitalplanning.nyc/facdb/
 
 # Department of Education - Polygons
 
-The Department of Education maintains an inventory of school tax lot properties (polygons).  The Department of Education does not publish this dataset.
+The Department of Education maintains an inventory of school tax lot properties (polygons).  The Department of Education does not publish this dataset.  Though perhaps it feeds into the Department of City Planning dataset above.
