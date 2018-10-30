@@ -75,6 +75,8 @@
 
 [[Scenic-Landmarks]]
 
+[[Schools]]
+
 [[Subway-Entrances]]
 
 [[Subway-Lines]]
