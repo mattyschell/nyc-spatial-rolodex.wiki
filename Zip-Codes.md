@@ -44,6 +44,7 @@ Zip codes are also baked into [[Address-Points]]
 
 All three of the links above should return the same zip code for an address.  Given the buffet of zip code boundaries available however, the zip code returned may or may not correspond to any of the other known zip code boundaries.
 
+Seriously, are you still reading this?  Well then you may be the only other person interested in a case where an address can be in different zip codes depending on the source. 55 Water Street (https://en.wikipedia.org/wiki/55_Water_Street) is an interesting address both because of the massive but rarely commented-upon building at that address, and also because (and possibly related) it belongs to either zip code 10041 or 10004.
 
 
 
