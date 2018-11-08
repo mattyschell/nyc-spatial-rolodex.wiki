@@ -1,4 +1,4 @@
-Sanitation Districts are the middle-tier geography in which the Department of Sanitation manages work. Sanitation Districts are commonly referred to as "DSNY Districts" and pronounced "Dee-Ess-En-Why Districts."
+Sanitation Districts are the middle-tier geography in which the Department of Sanitation manages work. Each Sanitation District corresponds to a garage.  Sanitation Districts are commonly referred to as "DSNY Districts" and pronounced "Dee-Ess-En-Why Districts."
 
 Sanitation Districts nest within the top-level [[Sanitation-Zones]]. Sanitation Districts are built up from [[Sanitation-Sections]] which in turn are based on [[Community-Districts]].  
 
