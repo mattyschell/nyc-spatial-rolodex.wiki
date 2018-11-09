@@ -81,6 +81,8 @@
 
 [[Sanitation-Districts]]
 
+[[Sanitation-Garages]]
+
 [[Sanitation-Sections]]
 
 [[Sanitation-Zones]]
