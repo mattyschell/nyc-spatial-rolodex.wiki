@@ -8,5 +8,7 @@ Sanitation Zones should not be confused with the proposed [[Commercial-Waste-Zon
 
 https://data.cityofnewyork.us/City-Government/DSNY-Zones/qsa5-iezm
 
-These boundaries occasionally change.  As of the fall 2018 update to Sanitation datasets on Open Data the links to the arcgis REST services no longer appear to work.
+These boundaries occasionally change, often in the fall in preparation for high-profile snow removal season.  Good luck determining which download link is correct.  As of fall 2018 you will get different shapes depending on which download option you choose.  Some of the downloads appear to be not just old, but straight up incorrect with missing chunks of the city.  The safest option may be to select the "original" download which produces a .geojson file with a decent-looking date in the file name.
+
+As of the fall 2018 update to Sanitation datasets on Open Data the links to the arcgis REST services no longer appear to work.
 
