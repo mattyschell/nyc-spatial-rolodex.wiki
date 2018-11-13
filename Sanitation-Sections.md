@@ -9,7 +9,9 @@ Sanitation Sections are named like "BKS062" which a sanitation geography pro wil
 
 https://data.cityofnewyork.us/City-Government/DSNY-Sections/hzb8-928j
 
-These boundaries occasionally change.  As of fall 2018 the links to the arcgis REST services no longer appear to work.
+These boundaries occasionally change, often in the fall in preparation for high-profile snow removal season.  Good luck determining which download link is correct.  As of fall 2018 you will get different shapes depending on which download option you choose.  Some of the downloads appear to be not just old, but straight up incorrect with chunks of the city missing from the file.  The safest option may be to select the "original" download which produces a .geojson file with a decent-looking date in the file name. 
+
+As of fall 2018 the links to the arcgis REST services no longer appear to work.
 
 ### Geocoding and Sanitation Sections
 
