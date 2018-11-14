@@ -4,12 +4,14 @@ Sanitation Sections are built from one or more [[Community-Districts]].  Sanitat
 
 Sanitation Sections are named like "BKS062" which a sanitation geography pro will immediately interpret as Section 2 in [[Sanitation-Districts]] 6 in the Brooklyn South [[Sanitation-Zones]].  The Department of Sanitation defines and uses this section name.  Sanitation Sections also have codes like "3062" which is section 062 within Brooklyn Borough (borough code 3).  The Department of City Planning uses and defines Sanitation Section codes.  Yes, Sanitation Sections are awarded 2 different unique identifiers.
 
+The Department of Sanitation does not use Sanitation Sections for snow operations and instead uses [[Snow-Sectors]].
+
 
 ### NYC Open Data
 
 https://data.cityofnewyork.us/City-Government/DSNY-Sections/hzb8-928j
 
-These boundaries occasionally change, often in the fall in preparation for high-profile snow removal season.  Good luck determining which download link is correct.  As of fall 2018 you will get different shapes depending on which download option you choose.  Some of the downloads appear to be not just old, but straight up incorrect with chunks of the city missing from the file.  The safest option may be to select the "original" download which produces a .geojson file with a decent-looking date in the file name. 
+These boundaries occasionally change.  Good luck determining which download link is correct.  As of fall 2018 you will get different shapes depending on which download option you choose.  Some of the downloads appear to be not just old, but straight up incorrect with chunks of the city missing from the file.  The safest option may be to select the "original" download which produces a .geojson file with a decent-looking date in the file name. 
 
 As of fall 2018 the links to the arcgis REST services no longer appear to work.
 
