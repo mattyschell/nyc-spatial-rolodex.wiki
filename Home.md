@@ -91,6 +91,8 @@
 
 [[Schools]]
 
+[[Snow-Sectors]]
+
 [[Subway-Entrances]]
 
 [[Subway-Lines]]
