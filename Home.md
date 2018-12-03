@@ -67,6 +67,8 @@
 
 [[Park-Zones]]
 
+[[Points-Of-Interest]]
+
 [[Poletop-Installations]]
 
 [[Police-Precincts]]
