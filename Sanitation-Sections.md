@@ -11,9 +11,13 @@ The Department of Sanitation does not use Sanitation Sections for snow operation
 
 https://data.cityofnewyork.us/City-Government/DSNY-Sections/hzb8-928j
 
-These boundaries occasionally change.  Good luck determining which download link is correct.  As of fall 2018 you will get different shapes depending on which download option you choose.  Some of the downloads appear to be not just old, but straight up incorrect with chunks of the city missing from the file.  The safest option may be to select the "original" download which produces a .geojson file with a decent-looking date in the file name. 
+These boundaries occasionally change.  As of winter 2018 most of the export options for this dataset split the records into two separate files. One file contains single outer ring polygons.  The second file contains records with multiple outer rings, commonly called "multipolygons."  This same weird split of the data also appears confusingly under the "download a specific layer's data" section.  
 
-As of fall 2018 the links to the arcgis REST services no longer appear to work.
+When contacted about this issue the NYC Open Data Team and/or the Department of Sanitation recommended using the Arcgis REST services directly from the Department of Sanitation.  The links to this service on NYC Open Data are incorrect. See below.
+
+### Department of Sanitation REST service
+
+https://services.arcgis.com/uKN48PkxmWiqJM9q/ArcGIS/rest/services
 
 ### Geocoding and Sanitation Sections
 
