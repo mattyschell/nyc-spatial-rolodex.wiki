@@ -9,13 +9,13 @@ Sanitation Districts are named like "BKS06" for district 6 within the Brooklyn S
 
 https://data.cityofnewyork.us/City-Government/DSNY-Districts/6j86-5s7z
 
-These boundaries occasionally change, often in the fall in preparation for high-profile snow removal season.  Good luck determining which download link is correct.  As of fall 2018 you will get different shapes depending on which download option you choose.  Some of the downloads appear to be not just old, but straight up incorrect with chunks of the city missing from the file.  
+These boundaries occasionally change, often in the fall in preparation for high-profile snow removal season. As of winter 2018 most of the export options for this dataset split the records into two separate files. One file contains single outer ring polygons.  The second file contains records with multiple outer rings, commonly called "multipolygons."  This same weird split of the data also appears confusingly under the "download a specific layer's data" section.  
 
-There's also an option to "Download a specific layer's data" with a dropdown for "layer_0" and "layer_1."  This option strangely appears to divide the dataset into single ring polygons (layer_0) and multipolygons (layer_1).
+When contacted about this issue the NYC Open Data Team and/or the Department of Sanitation recommended using the Arcgis REST services directly from the Department of Sanitation.  See below.
 
-The safest option may be to select the "original" download which produces a .geojson file with a decent-looking date in the file name.
+### Department of Sanitation REST service
 
-As of fall 2018 the links to the arcgis REST services no longer appear to work.
+https://services.arcgis.com/uKN48PkxmWiqJM9q/arcgi
 
 ### Geocoding and Sanitation Districts
 
