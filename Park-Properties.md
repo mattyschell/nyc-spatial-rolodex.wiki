@@ -8,6 +8,8 @@ As of summer 2018 The Department of Parks and Recreation releases this dataset m
 
 The publicly released Parks Properties differs slightly from the internal Parks Properties dataset maintained by the Department of Parks and Recreation (and sometimes shared with other city agencies).  The Properties published to NYC Open Data excludes retired properties, pending acquisitions/tracking sites, and sites with zero acreage.
 
+Minor caution: Depending on your software's tolerance and awareness of such things, many of the shapes in this dataset may be invalid. Best to download, check, and repair if necessary before proceeding.
+
 **Caution** In the past the Parks Properties dataset on NYC Open Data has been switcheroo'd with the [[Park-Zones]] dataset.  The Park Properties dataset should contain approximately 2,000 records.
 
 # NYC Open Data - Functional Parkland
