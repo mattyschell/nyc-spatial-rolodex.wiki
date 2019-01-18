@@ -1,10 +1,15 @@
+New York City's Department of City Planning merges the Primary Land Use Tax Lot Output (PLUTO, pronounced just like the minor planet) dataset with the Department of Finance Digital Tax Map to create MapPLUTO (commonly pronounced "map pluto").
+
+As of early 2019 the Department of City Planning has migrated the code that builds MapPLUTO to GitHub.  https://github.com/NYCPlanning/db-pluto 
+
+
 # Bytes of The Big Apple
 
 https://www1.nyc.gov/site/planning/data-maps/open-data/dwn-pluto-mappluto.page#mappluto
 
 This tax lot dataset is irregularly updated.  Sometimes there are two releases per year (YYv1, YYv2), sometimes there is a single release.
 
-The download page includes a link to an 81 page pdf documenting this dataset.  That link is under the "Metadata" column.  The second P in MAPPLUTO stands for "Primary," which means that much of the 81 page pdf describes handling of values that do not map (sorry) directly to tax lots.
+The download page includes a link to an 81 page pdf documenting this dataset.  That link is under the "Metadata" column.  The second P in MAPPLUTO stands for "Primary," which means that much of the 81 page pdf describes handling of values that do not map (sorry) directly to tax lots. 
 
 # Open Data Portal
 
