@@ -37,3 +37,5 @@ As of winter 2019 the following neighborhood names exist in the Bytes of the Big
 * Kingsbridge Heights
 * Queensbridge
 * Rockaway Beach
+
+The Allerton vs Bronxdale neighbohood labels are perhaps the most dangerous ones to mishandle, depending on your audience.  See for example: https://web.archive.org/web/20180121130005/https://www.nytimes.com/2014/04/07/nyregion/a-bronx-neighborhood-fights-for-its-spot-on-the-map.html
