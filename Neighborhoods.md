@@ -8,7 +8,7 @@ https://data.cityofnewyork.us/City-Government/Neighborhood-Names-GIS/99bc-9p23
 
 The Department of City Planning created a poster and website in 2014 called "New York City: A City of Neighborhoods."  The neighborhood names and point locations on NYC Open Data are the approximate centroids of the unofficial neighborhoods that appear on Department of City Planning poster.  Presumably this dataset is rarely, if ever, updated.
 
-As of early 2019 the following neighborhood names appear on NYC Open Data but not in the direct download from Bytes of The Big Apple:
+As of early 2019 the following neighborhood names appear on NYC Open Data but not in the direct download from Bytes of The Big Apple (see next section):
 
 * Downtown Flushing
 * Navy Yard
