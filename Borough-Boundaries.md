@@ -11,7 +11,7 @@ Clipped to Shoreline
 
 https://data.cityofnewyork.us/City-Government/Borough-Boundaries/tqmj-j8zm
 
-The description for this dataset says "water excluded" but doesn't in fact exclude interior water.  The Department of Information Technology and Telecommunications maintains non-published landmass and borough datasets that exclude interior water.
+The description for this dataset says "water excluded" but doesn't in fact exclude interior water.  The Department of Information Technology and Telecommunications maintains non-published landmass and borough datasets that exclude interior water, see [NYC_Landmass](https://github.com/mattyschell/NYC_Landmass)
 
 ### Boundary Notes
 
