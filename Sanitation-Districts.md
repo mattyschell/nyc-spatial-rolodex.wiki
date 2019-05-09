@@ -15,6 +15,8 @@ When contacted about this issue the NYC Open Data Team and/or the Department of 
 
 ### Department of Sanitation REST service
 
+Working as of May 2019 but may not be intended for public consumption.
+
 https://services.arcgis.com/uKN48PkxmWiqJM9q/ArcGIS/rest/services
 
 ### Geocoding and Sanitation Districts
