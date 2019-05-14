@@ -6,7 +6,7 @@ However the New York City Department of City Planning builds political boundarie
 
 https://www1.nyc.gov/site/planning/data-maps/open-data.page#district_political
 
-The New York City Department of City Planning serves "New York State Assembly Districts" as either clipped to shoreline or with water areas included.  The "Download" options yield a zipped shapefile named after the current year.
+The New York City Department of City Planning serves "State Assembly Districts" as either clipped to shoreline or with water areas included.  The "Download" options yield a zipped shapefile named after the current year.
 
 As of 2019 the REST service URL is at http://services5.arcgis.com/GfwWNkhOj9bNBqoJ/arcgis/rest/services/nyad/FeatureServer/0 .  Does this change?  Only time or a helpful contact from someone at the Department of City Planning will tell.
 
