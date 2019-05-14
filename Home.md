@@ -2,6 +2,8 @@
 
 [[Address-Points]]
 
+[[Assembly-Districts]] (state)
+
 ## B
 
 [[Bicycle-Parking]]
@@ -110,6 +112,8 @@
 [[Scenic-Landmarks]]
 
 [[Schools]]
+
+[[Senate-Districts]] (state)
 
 [[Snow-Sectors]]
 
