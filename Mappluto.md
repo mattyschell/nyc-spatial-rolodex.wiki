@@ -1,6 +1,10 @@
 New York City's Department of City Planning merges the Primary Land Use Tax Lot Output (PLUTO, pronounced just like the minor planet) dataset with the Department of Finance Digital Tax Map to create MapPLUTO (commonly pronounced "map pluto").
 
-As of early 2019 the Department of City Planning has migrated the code that builds MapPLUTO to GitHub.  https://github.com/NYCPlanning/db-pluto 
+As of early 2019 the Department of City Planning has migrated the code that builds MapPLUTO to GitHub.  
+
+https://github.com/NYCPlanning/db-pluto 
+
+The documentation on that GitHub repo now includes a very nice summary of the dataset and is surely better than anything jotted here on this page you are currently reading.
 
 
 # Bytes of The Big Apple
