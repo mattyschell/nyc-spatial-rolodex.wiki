@@ -22,4 +22,4 @@ Be advised that LION street segments are divided into smaller bits anywhere that
 
 LION street segments may also be stacked up on top of each other.  This can happen when streets are in a double decker configuration in the real world (like on a bridge) or when streets have more than one name.  
 
-So use caution if labeling streets using the LION dataset.  And know that the phrase "single line representation" in the LION docs means something specific to people who maintain spatial data.
+So use caution if labeling streets using the LION dataset.  And know that the phrase "single line representation" in the LION docs has a specific but somewhat counterintuitive definition.
