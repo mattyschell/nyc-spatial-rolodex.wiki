@@ -1,4 +1,4 @@
-The New York City Department of Design and Construction (commonly referred to as DDC, "Dee Dee See") is "designing things for you." https://www1.nyc.gov/site/ddc/about/about-ddc.page
+The New York City Department of Design and Construction (commonly referred to as DDC, "Dee Dee See") is "building for you." https://www1.nyc.gov/site/ddc/about/about-ddc.page
 
 # Open Data Portal
 
