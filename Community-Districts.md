@@ -1,6 +1,8 @@
 The New York City charter mandates Community Districts as a unit of geography to review and monitor quality of life.  Except for minor adjustments they are constant over time, and technocratic names like "1 Manhattan" are less controversial than neighborhood names and frequently more fluid neighborhood boundaries.
 
-Each community district has an appointed community board. Community boards have websites. http://www.nyc.gov/html/cau/html/cb/cb.shtml
+Each community district has an appointed community board. Community boards have websites. 
+
+https://www1.nyc.gov/site/cau/community-boards/manhattan-boards.page
 
 ### Open Data
 
