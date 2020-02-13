@@ -11,6 +11,6 @@ In the Open Data dataset points with lm_type = ‘Interior Landmarks’ are 'int
 
 # ArcGIS REST Services
 
-As of winter 2020 the Landmarks Preservation Commission publishes ArcGIS REST data services supporting the [Discover New York City Landmarks](http://nyclpc.maps.arcgis.com/apps/webappviewer/index.html?id=93a88691cace4067828b1eede432022b) application, including Scenic Landmarks here:
+As of winter 2020 the Landmarks Preservation Commission publishes (possibly with restrictions) ArcGIS REST data services supporting the [Discover New York City Landmarks](http://nyclpc.maps.arcgis.com/apps/webappviewer/index.html?id=93a88691cace4067828b1eede432022b) application, including Scenic Landmarks here:
 
 https://services5.arcgis.com/Oos4pNA2538iVFA1/ArcGIS/rest/services
