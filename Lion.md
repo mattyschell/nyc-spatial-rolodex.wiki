@@ -12,7 +12,7 @@ https://www1.nyc.gov/site/planning/data-maps/open-data/dwn-lion.page
 
 ### New York City Open Data
 
-This appears to be the same zip file as what's available on the Department of City Planning download page.  The Open Data page also includes archived versions from prior years.
+This appears to be a copy of the file available on the Department of City Planning download page though it may be a release behind the definitive source.  The Open Data page also includes archived versions from prior years.
 
 https://data.cityofnewyork.us/City-Government/LION/2v4z-66xt
 
