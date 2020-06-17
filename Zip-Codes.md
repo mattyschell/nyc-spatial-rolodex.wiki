@@ -2,9 +2,15 @@ General refresher on United States Postal Service (USPS) zip codes, which aren't
 
 https://github.com/iandees/wtf-zipcodes
 
+Since ZIP codes aren't even real geographies to begin with, they are super susceptible to the modifiable areal unit problem.
+
+https://en.wikipedia.org/wiki/Modifiable_areal_unit_problem
+
 The USPS site for pricing direct mailers may be useful for visualizing mail carrier routes and PO boxes relative to USPS zip codes 
 
 https://eddm.usps.com/eddm/customer/routeSearch.action
+
+If you read all of the above and, thus familiarized, still want to use ZIP codes good luck with the data sources below.
 
 ### NYC Open Data
 
