@@ -1,0 +1,20 @@
+The New York City Department of Design and Construction manages both public buildings (also called "structures") projects, in addition to infrastructure projects.
+
+https://www1.nyc.gov/site/ddc/projects/projects.page
+
+### Arcgis Web Feature Service
+
+See DDC_Active_Public_Buildings_Projects
+
+https://dservices.arcgis.com/v09SvJE7IY8GgvSx/arcgis/services/DDC_ACTIVEPROJECTS_PUBLIC/WFSServer
+
+### Open Data Portal
+
+Not spatial. 
+
+https://data.cityofnewyork.us/Housing-Development/Active-Projects-Public-Buildings/g9ub-hrve
+
+
+
+
+
