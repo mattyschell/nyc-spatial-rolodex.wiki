@@ -20,6 +20,10 @@
 
 ## C
 
+[[Capital-Projects-Buildings]]
+
+[[Capital-Projects-Infrastructure]]
+
 [[Capital-Street-Projects]]
 
 [[City-Council-Districts]]
