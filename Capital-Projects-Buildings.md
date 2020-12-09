@@ -1,6 +1,5 @@
-The New York City Department of Design and Construction manages both public buildings (also called "structures") projects, in addition to infrastructure projects.
+The New York City Department of Design and Construction (DDC, pronounced "Dee Dee See") manages both public buildings (also called "structures") projects, in addition to [[Capital-Projects-Infrastructure]] .
 
-https://www1.nyc.gov/site/ddc/projects/projects.page
 
 ### Arcgis Web Feature Service
 
