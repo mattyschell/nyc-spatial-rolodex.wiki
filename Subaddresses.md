@@ -1,0 +1,3 @@
+Subaddresses are also known as unit addresses.  [Address-Points](https://github.com/mattyschell/nyc-spatial-rolodex/wiki/Address-Points) typically have subaddresses when the address has multiple addressable units like "Apt 1, Apt2" etc.  
+
+The NYC Department of City Planning and Department of Information Technology and Telecommunications maintain subaddresses in the Citywide Street Centerline database.  These subaddresses are used in emergency response and geocoding, but do not appear to be published.
