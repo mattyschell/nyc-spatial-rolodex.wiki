@@ -69,6 +69,8 @@
 
 ## J
 
+[[Joint-Interest-Areas]]
+
 ## K
 
 ## L
