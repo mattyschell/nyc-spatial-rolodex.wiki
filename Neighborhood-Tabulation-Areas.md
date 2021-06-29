@@ -1,4 +1,4 @@
-The New York City Department of City Planning defines Neighborhood Tabulation Areas as a type of statistical geography with more people than a census tract but fewer than a [community district](Community-Districts).  The Department of City Planning combines census tracts with a [community district tabulation area](Community-District-Tabulation-Areas) to form Neighborhood Tabulation Areas.  NTAs nest within CDTAs.
+The New York City Department of City Planning defines Neighborhood Tabulation Areas as a type of statistical geography with more people than a census tract but fewer than a [community district](Community-Districts).  The Department of City Planning combines census tracts within a [community district tabulation area](Community-District-Tabulation-Areas) to form Neighborhood Tabulation Areas.  NTAs nest within CDTAs.
 
 For statisticians working with US Census Bureau American Community Survey data the sample size within census tracts is often too small for reliable statistical work.  Neighborhood Tabulation Areas are intended to be a consistent, low-level geography with good statistical rigor.  
 
