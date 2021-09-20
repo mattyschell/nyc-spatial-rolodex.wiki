@@ -2,6 +2,8 @@
 
 From https://www1.nyc.gov/html/dot/html/infrastructure/protectedst.shtml
 
+See also [[Holiday-Embargo-Streets]]
+
 ### NYC Department of Transportation
 
 The New York City Department of Transportation maintains protected streets in an internal spatial database.  They publish this database as lists of street segments and intersections.
