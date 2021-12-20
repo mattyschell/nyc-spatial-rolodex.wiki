@@ -85,6 +85,8 @@
 
 [[Link-NYC-Kiosks]]
 
+[[Loft-Board-Buildings]]
+
 ## M
 
 [[Mappluto]] (Map Primary Land Use Tax Lot Output)
