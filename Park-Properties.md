@@ -2,7 +2,9 @@ The New York City Department of Parks and Recreation maintains two parks polygon
 
 # NYC Open Data - Parks Properties
 
-(New link, June 2018) https://data.cityofnewyork.us/City-Government/Parks-Properties/k2ya-ucmv
+This link is ever changing, best to search NYC Open Data for "Parks Properties."
+
+https://data.cityofnewyork.us/Recreation/Parks-Properties/enfh-gkve
 
 As of summer 2018 The Department of Parks and Recreation releases this dataset monthly.  The Department of Information Technology and Telecommunications refreshes NYC Open Data with the monthly release provided by the Department of Parks and Recreation.
 
