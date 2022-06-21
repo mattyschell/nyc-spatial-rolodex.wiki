@@ -18,5 +18,6 @@ https://data.cityofnewyork.us/Transportation/Parking-Meters-ParkNYC-Blockfaces/s
 
 https://data.cityofnewyork.us/Transportation/Parking-Meters-Citywide-Rate-Zones/da76-p95d
 
+# NYC Department of Transportation - Parking Meter Web Feature Service
 
-
+https://services.arcgis.com/wmZOI9vyUBq1zTZx/arcgis/rest/services/Parking_Meters/FeatureServer
