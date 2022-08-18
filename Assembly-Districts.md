@@ -1,4 +1,4 @@
-The New York State Assembly is the lower house of New York State government.  Assembly District boundaries change significantly in the years after the release of the decennial census.  The current boundaries reflect the 2010 decennial census results.
+The New York State Assembly is the lower house of New York State government.  Assembly District boundaries change significantly in the years after the release of the decennial census.  The current boundaries reflect the 2020 decennial census results.
 
 However the New York City Department of City Planning builds political boundaries from the yearly [LION (streets)](https://github.com/mattyschell/nyc-spatial-rolodex/wiki/Lion) so presumably boundaries shift slightly based on improvements in the accuracy of the underlying streets data.
 
