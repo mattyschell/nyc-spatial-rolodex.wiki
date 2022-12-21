@@ -23,7 +23,7 @@ https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-Ma
 
 # PLUTO Data Downloader
 
-Verify that the version of the data currently being returned.
+Verify the version of the data currently being returned, it may be stale.
 
 https://github.com/chriswhong/plutoplus
 
