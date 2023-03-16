@@ -1,6 +1,6 @@
 "LION is a single line representation of New York City streets containing address ranges and other information."
 
-LION presumably is an acronym or initialism for something but no one seems to refer to it as anything other than "Lion," like the big cat.
+LION presumably is an acronym or initialism for something but no one seems to refer to it as anything other than "Lion," like the big cat.  It was named to be similar to the US Census Bureau's [TIGER](https://en.wikipedia.org/wiki/Topologically_Integrated_Geographic_Encoding_and_Referencing)
 
 ### New York City Department of City Planning
 
