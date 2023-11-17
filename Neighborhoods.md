@@ -2,6 +2,10 @@ In 2015 The New York Public Library published a general background and resources
 
 https://www.nypl.org/blog/2015/05/12/researching-nyc-neighborhoods
 
+The New York Times also crowdsourced fuzzy neighborhood boundaries here:
+
+https://www.nytimes.com/interactive/2023/upshot/extremely-detailed-nyc-neighborhood-map.html
+
 ## NYC Open Data
 
 https://data.cityofnewyork.us/City-Government/Neighborhood-Names-GIS/99bc-9p23
