@@ -1,14 +1,23 @@
-The Department of Finance maintains Tax Lots in the Digital Tax Map.  The Department of Information Technology and Telecommunications and the Department of Finance publish these tax lots as the online Digital Tax Map and as an extract on NYC Open Data.
+The Department of Finance maintains Tax Lots in the Property Information Portal (PIP).  The Department of Finance publishes these tax lots as a service on the NYCMaps ArcGIS Online organization.  The Department of Finance also publishes these tax lots in  some form on the NYC Open Data Portal.
 
-# NYC Open Data
+## Property Information Portal (formerly Digital Tax Map)
 
-Tax Lots can be difficult to find on Open Data because they're hidden inside a zip file in the "Department of Finance Digital Tax Map" dataset. The Department of Information Technology and Telecommunication loads this dataset weekly.  It's a giant (~500 MB) zip file containing 7 related shapefiles.
+https://propertyinformationportal.nyc.gov/
 
-Polygon tax lots are inside the zip file and named like "DTM_Tax_Lot_Polygon"  The shapefile "DTM_Tax_Lot_Face" describes lines around tax lots and unless you are a tax map wizard you probably do not want to look at these lines.
+## NYCMaps ArcGIS Online
 
-More metadata here: https://github.com/CityOfNewYork/nyc-geo-metadata/blob/master/Metadata/Metadata_DigitalTaxMap.md
+Item Page
+* https://nyc.maps.arcgis.com/home/item.html?id=fabad80e6d19499ca63bb95954eee009
 
-# Digital Tax Map
+REST Service
+* https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/Tax_Lot_View/FeatureServer
 
-Visualization only. The Current Tax Map is at http://gis.nyc.gov/taxmap/
+## NYC Open Data
+
+Tax Lots can be difficult to find on Open Data because they're hidden inside a zip file in the "Department of Finance Digital Tax Map" dataset. Historically the NYC Office of Technology and Innovation loaded this dataset weekly.  It's a big(~500 MB) zip file containing 7 related shapefiles.
+
+Polygonal tax lots are inside the zip file and named like "DTM_Tax_Lot_Polygon."  Do not be fooled by the shapefile "DTM_Tax_Lot_Face" which describes lines around tax lots. Unless you are a tax map wizard you probably do not want to look at these lines.
+
+More (outdated) metadata here: https://github.com/CityOfNewYork/nyc-geo-metadata/blob/master/Metadata/Metadata_DigitalTaxMap.md
+
 
