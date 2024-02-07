@@ -6,20 +6,21 @@ Sanitation Sections are named like "BKS062" which a sanitation geography pro wil
 
 The Department of Sanitation does not use Sanitation Sections for snow operations and instead uses [[Snow-Sectors]].
 
+### Department of Sanitation REST service
+
+Working as of 2024 but may not be intended for public consumption. 
+
+https://services.arcgis.com/uKN48PkxmWiqJM9q/ArcGIS/rest/services
+
 
 ### NYC Open Data
 
-https://data.cityofnewyork.us/City-Government/DSNY-Sections/hzb8-928j
+https://data.cityofnewyork.us/City-Government/DSNY-Sections-Map-/5hwa-9qfj
 
-These boundaries occasionally change.  As of winter 2018 most of the export options for this dataset split the records into two separate files. One file contains single outer ring polygons.  The second file contains records with multiple outer rings, commonly called "multipolygons."  This same weird split of the data also appears confusingly under the "download a specific layer's data" section.  
+These boundaries occasionally change.  In the past the export options for this dataset split the records into two separate files. One file contains single outer ring polygons.  The second file contains records with multiple outer rings, commonly called "multipolygons."  This same weird split of the data also appears confusingly under the "download a specific layer's data" section.  
 
 When contacted about this issue the NYC Open Data Team and/or the Department of Sanitation recommended using the Arcgis REST services directly from the Department of Sanitation.  The links to this service on NYC Open Data may not be working, and need to be changed from "http" to "https". See below.
 
-### Department of Sanitation REST service
-
-Working as of May 2019 but may not be intended for public consumption. 
-
-https://services.arcgis.com/uKN48PkxmWiqJM9q/ArcGIS/rest/services
 
 ### Geocoding and Sanitation Sections
 
