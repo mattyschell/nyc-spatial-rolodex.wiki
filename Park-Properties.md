@@ -1,3 +1,5 @@
+For all parks see [[Park]]
+
 The New York City Department of Parks and Recreation maintains two parks polygon datasets.  "Parks Properties" is New York City property under the jurisdiction of the Department of Parks and Recreation.  "Functional Parkland" is Parks Properties that have been reshaped for better cartographic presentation on printed or digital maps.  For example, many parks properties have been extended to the curbline in the functional parkland dataset. 
 
 # NYC Open Data - Parks Properties
