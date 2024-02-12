@@ -143,6 +143,8 @@
 
 [[Parking-Meters]]
 
+[[Pavement-Edge]]
+
 [[Points-Of-Interest]]
 
 [[Poletop-Installations]]
