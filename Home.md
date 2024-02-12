@@ -145,6 +145,8 @@
 
 [[Pavement-Edge]]
 
+[[Plazas]]
+
 [[Points-Of-Interest]]
 
 [[Poletop-Installations]]
