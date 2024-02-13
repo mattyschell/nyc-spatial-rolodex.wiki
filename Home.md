@@ -191,6 +191,8 @@
 
 [[Shoreline]]
 
+[[Sidewalk]]
+
 [[Snow-Sectors]]
 
 [[Subway-Entrances]]
