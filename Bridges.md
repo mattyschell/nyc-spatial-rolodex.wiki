@@ -2,7 +2,7 @@
 
 See the Bridge subtype under transport structure.
 
-https://github.com/CityOfNewYork/nyc-planimetrics/blob/main/Capture_Rules.md#transport-structure
+https://github.com/CityOfNewYork/nyc-planimetrics/blob/main/Capture_Rules.md#subtype-bridge
 
 ### NYCMaps ArcGIS Online
 
