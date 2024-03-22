@@ -12,6 +12,15 @@ A self-described "elite" group at the New York City Office of Technology and Inn
 
 https://github.com/mattyschell/nyc-spatial-rolodex/blob/main/nyc-spatial-rolodex-citymap.pdf
 
-Eventually the NYCMap concept evolved into a standard "kitchen sink" Geographic Information System web application that was mostly abandoned by around 2020.
+Eventually the NYCMap concept evolved into a standard "kitchen sink" Geographic Information System web application NYCityMap that was mostly abandoned by around 2020.
 
 https://github.com/mattyschell/nyc-spatial-rolodex/blob/main/nyc-spatial-rolodex-nycitymap.png
+
+Vendor ESRI and The NYC Office of Technology and Innovation rebuilt NYCityMap as NYCityMap 2.0.  Here is 2023 a presentation from the project manager at ESRI: 
+
+https://github.com/timcala37/citymap-feedback/blob/main/Many%20Lives%20of%20CityMap%20032124.pptx
+
+And here is a link to NYCityMap 2.0:
+
+https://experience.arcgis.com/experience/d826b115c87841d491c2b41fcb175305
+
