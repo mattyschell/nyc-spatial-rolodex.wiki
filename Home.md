@@ -224,6 +224,8 @@
 
 [[Tax-Lots]]
 
+[[Tax-Map]]
+
 [[Truck-Routes]]
 
 [[Tunnels]]
