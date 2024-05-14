@@ -8,24 +8,19 @@ https://propertyinformationportal.nyc.gov/
 
 ## NYCMaps ArcGIS Online
 
-This is what you want. Air lots are a sublayer of a set of tables commonly referred to as the SCAR tables.
+This is what you want. 
 
-Air Lot (non spatial) Item Page
-* https://nyc.maps.arcgis.com/home/item.html?id=6c20b166e63348f3ad89c2aabebcc2a7&sublayer=0
+Air Lot (non spatial) Service
+* https://services6.arcgis.com/yG5s3afENB5iO9fj/ArcGIS/rest/services/Digital_Tax_Map_VIEW/FeatureServer/6
 
 Air Lot Polygon (3D) Item Page
 * https://nyc.maps.arcgis.com/home/item.html?id=c4c75b9a0e2b4d6da005dd78f4e4b3a8&sublayer=2
 
-Air Lot REST Service
-* https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/v_PIP_SCAR_Tables_view/FeatureServer/0
-
 Air Lot Polygon (3D) REST Service
-* https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/v_PIP_SCAR_Tables_view/FeatureServer/0
+* https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/V_PIP_3D_Multipatches_and_Polygons_WFL1/FeatureServer/2
 
 ## NYC Open Data
 
-Air Lots can be difficult to find on Open Data because they're hidden inside a zip file or geodatabase in the "Department of Finance Digital Tax Map" dataset. 
-
-More (outdated) metadata here: https://github.com/CityOfNewYork/nyc-geo-metadata/blob/master/Metadata/Metadata_DigitalTaxMap.md
+Air Lots can be difficult to find on Open Data. There's some (outdated) metadata here: https://github.com/CityOfNewYork/nyc-geo-metadata/blob/master/Metadata/Metadata_DigitalTaxMap.md
 
 
