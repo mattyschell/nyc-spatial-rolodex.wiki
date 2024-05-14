@@ -6,7 +6,7 @@ In those instances where a condominium exists on multiple base lots, multiple re
 
 The Department of Finance publishes the most current condominium dataset from this service.
  
-https://services6.arcgis.com/yG5s3afENB5iO9fj/ArcGIS/rest/services/v_PIP_SCAR_Tables_view/FeatureServer/1
+https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/Digital_Tax_Map_VIEW/FeatureServer/7
 
 ### NYC Open Data
 
