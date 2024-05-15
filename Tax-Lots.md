@@ -1,23 +1,20 @@
-The Department of Finance maintains Tax Lots in the Property Information Portal (PIP).  The Department of Finance publishes these tax lots as a service on the [NYCMaps](https://nyc.maps.arcgis.com/home/index.html) ArcGIS Online organization.  The Department of Finance also publishes these tax lots in  some form on the NYC Open Data Portal.
+The Department of Finance publishes tax lots on the [Property Information Portal](https://propertyinformationportal.nyc.gov/).  To support the Property Information Portal the Department of Finance publishes a tax lot service on the [NYCMaps](https://nyc.maps.arcgis.com/home/index.html) ArcGIS Online organization.  The Department of Finance also publishes these lots in some form on the NYC Open Data Portal.
+
+See [[Tax-Map]] for more background.
 
 Do not be fooled by the datasets named "Tax Lot **Face**" which describe lines around tax lots. Unless you are a tax map wizard you probably do not want to look at these lines.
 
-## Property Information Portal (formerly Digital Tax Map)
+Tax lots nest within [[Tax-Blocks]].
 
-https://propertyinformationportal.nyc.gov/
 
 ## NYCMaps ArcGIS Online
 
-This is what you want.
+This is what you want. 
 
-Item Page
-* https://nyc.maps.arcgis.com/home/item.html?id=8bf9967980764e95bc6c2b6f6abbcbdd&sublayer=5
+Tax lot service updated monthly (stable)
 
-REST Service
 * https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/Digital_Tax_Map_VIEW/FeatureServer/5
 
-## NYC Open Data
+Tax lot service updated daily
 
-Tax Lots can be difficult to find on Open Data because they're hidden inside a zip file in the "Department of Finance Digital Tax Map" dataset. There's some outdated metadata here: https://github.com/CityOfNewYork/nyc-geo-metadata/blob/master/Metadata/Metadata_DigitalTaxMap.md
-
-
+* https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/DTM_ETL_DAILY_view/FeatureServer/0
