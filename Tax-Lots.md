@@ -9,7 +9,7 @@ Tax lots nest within [[Tax-Blocks]].
 
 ## NYCMaps ArcGIS Online
 
-This is what you want. 
+This is what you want. These services may have a defined maximum and minimum scale.  If you don't see any data you may need to override these scales.  For example in ArcGIS Pro navigate to "Layer Properties" and set the visibility range "In beyond" and "Out beyond" to none.
 
 Tax lot service updated monthly (stable)
 
