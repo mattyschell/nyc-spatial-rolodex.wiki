@@ -1,4 +1,4 @@
-The Fire Department of New York (FDNY) maintains Fire Companies.  Fire Companies nest within [[Fire-Battalions]].
+The Fire Department of New York (FDNY) maintains Fire Companies.  Fire Companies nest within [[Fire-Battalions]] which nest within [[Fire-Divisions]].
 
 ### Department of City Plannning: Bytes of The Big Apple
 
