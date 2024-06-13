@@ -2,7 +2,7 @@ The New York City Housing Authority (NYCHA, pronounced "Nite-Cha") is a New York
 
 # Open Data Portal
 
-https://data.cityofnewyork.us/Housing-Development/Map-of-NYCHA-Developments/i9rv-hdr5
+https://data.cityofnewyork.us/Housing-Development/NYCHA-Public-Housing-Developments-Map/npwq-dpkb
 
 These boundaries are not perfectly accurate.  They may have been digitized by hand around Housing Authority developments using tax lots, possibly from prior years, as a base layer.  
 
