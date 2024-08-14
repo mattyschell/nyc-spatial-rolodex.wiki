@@ -14,19 +14,19 @@ If you read all of the above and, thus familiarized, still want to use ZIP codes
 
 ### NYC Open Data
 
-ZIP Codes have been removed from NYC Open Data.
+NYC Open data removed ZIP Codes from the open data portal in 2023.
 
+Many members of the public pointed out what they considered to be inaccuracies in the ZIP Code boundaries. Without an authoritative source the GIS experts felt it best to remove the ZIP Codes. No ZIP Codes was preferable to making implied claims about the legacy ZIP Codes on NYC Open Data being authoritative in any way.
 
 ### NYC Street Centerline Database
 
-The Office of Technology and Innovation, in partnership with the Department of City Planning, maintains a ZIP code feature class in the Citywide Street Centerline (CSCL) database.  The data is not published.  
+The Office of Technology and Innovation, in partnership with the Department of City Planning, maintains a polygon ZIP Code feature class in the Citywide Street Centerline (CSCL) database.  The data is not published and has not been edited in many years.  
 
-The polygons in this dataset overlap, with smaller ZIP codes fully contained within larger ZIP codes (ex 10151 contained by 10022).  Most mapping software orders shape rendering by the order of records in the data, usually a synthetic key.  So a naive mapping of these ZIP codes will often cause 10151 to disappear "behind" 10022.
+The polygons in this dataset overlap, with smaller ZIP codes fully contained within larger ZIP codes (ex 10151 contained by 10022).  Most mapping software orders shape rendering by the order of records in the data, usually a synthetic key.  So a naïve mapping of these ZIP codes will often cause 10151 to disappear "behind" 10022.
 
 Some staff at the NYC Office of Technology and Innovation recall that these ZIP codes were hand crafted from US Census Bureau ZIP Code Tabulation Areas after the 2000 census.  NYC ZIP Codes may have been updated by hand as recently as around 2010 as new US Postal Service ZIP codes came online.  At some point the updates to the NYC file stopped and the same NYC ZIP Code boundaries have been kicking around city agencies as the official ZIP codes for years with little attention paid to details like you are for some reason reading on this page.
 
-In past these ZIP codes fed into New York City's geocoders of record (see below, "Geocoding and Addresses"). This may no longer be the case.
-
+Internal legacy tools in the CSCL database continue to apply these ZIP Codes to street centerlines. The Department of City Planning periodically corrects centerline ZIP codes where commercial data does not match the ancient ZIP Code polygon boundaries in the database.  
 
 ### Other Sources
 
