@@ -17,4 +17,11 @@ Add #data to preview the tabular data.
 https://nyc.maps.arcgis.com/home/item.html?id=8bf9967980764e95bc6c2b6f6abbcbdd#data
 
 
+## NYC Open Data
+
+Department of Finance Digital Tax Map collection
+* https://data.cityofnewyork.us/browse?Data-Collection_Data-Collection=Department+of+Finance+Digital+Tax+Map
+
+
+
 
