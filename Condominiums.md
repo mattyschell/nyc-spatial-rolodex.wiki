@@ -18,3 +18,11 @@ Condo (non spatial) service updated monthly (stable)
 Condo (non spatial) service updated daily
 
 * https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/DTM_ETL_DAILY_view/FeatureServer/3
+
+
+## NYC Open Data
+
+Department of Finance Digital Tax Map collection
+* https://data.cityofnewyork.us/browse?Data-Collection_Data-Collection=Department+of+Finance+Digital+Tax+Map
+
+
