@@ -18,3 +18,8 @@ Tax lot service updated monthly (stable)
 Tax lot service updated daily
 
 * https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/DTM_ETL_DAILY_view/FeatureServer/0
+
+## NYC Open Data
+
+Department of Finance Digital Tax Map collection
+* https://data.cityofnewyork.us/browse?Data-Collection_Data-Collection=Department+of+Finance+Digital+Tax+Map
