@@ -24,6 +24,11 @@ Air Lot Polygon (3D) Item Page
 Air Lot Polygon (3D) REST Service
 * https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/V_PIP_3D_Multipatches_and_Polygons_WFL1/FeatureServer/2
 
+## NYC Open Data
+
+Department of Finance Digital Tax Map collection
+* https://data.cityofnewyork.us/browse?Data-Collection_Data-Collection=Department+of+Finance+Digital+Tax+Map
+
 
 
 
